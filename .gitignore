@@ -158,3 +158,6 @@ vite.config.ts.timestamp-*
 
 # Models
 .unimemory
+
+# Docker
+pgdata
